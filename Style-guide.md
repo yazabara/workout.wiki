@@ -1,5 +1,5 @@
 # Style Guide
 
-** SASS **
+**SASS**
 
 
