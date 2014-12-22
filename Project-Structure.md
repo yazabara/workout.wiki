@@ -22,6 +22,6 @@ App
 В этом блоке описываются все jade-файлы, т.е. непосредственно верстка страниц и блоков.
 Подробнее можно почитать тут [JADE information](https://github.com/yazabara/workout/wiki/JADE)
 
-## SASS
+## Sass
 В этом блоке описываются все sass-файлы, т.е. непосредственно стилизация приложения.
 Подробнее можно почитать тут [SASS information](https://github.com/yazabara/workout/wiki/SASS%5Bstructure-and-style-guide%5D)
