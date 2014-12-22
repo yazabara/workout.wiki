@@ -27,13 +27,13 @@ sass
 ```
 
 common.sass - файл, включающий в себя import других файлов.:
-`
+```
 @import "common/mixins";
 @import "common/main";
 @import "common/blocks";
 @import "common/fonts";
 @import "common/pages";
-`
+```
 
 Соответственно:
  * _mixins.scss - содержит основные mixin'ы.
