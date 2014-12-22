@@ -47,3 +47,15 @@ common.sass - файл, включающий в себя import других ф�
 
 Правила необходимо писать для классов и как можно обще.
 
+```
+@font-face {
+	font-family: 'Archive Font';
+	src: url('fonts/Archive.otf');
+	font-weight: normal;
+	font-style: normal;
+}
+.new-font {
+	font-family: 'Archive Font';
+}
+```
+Если для конкретной страницы нужно изменить поведение стиля - меняем именно файле, которые отвечает за стилизацию страницы.
