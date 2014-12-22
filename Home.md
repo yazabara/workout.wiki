@@ -3,6 +3,6 @@
 Приложение предназначено для любителей спорта. Разрабатывалось прежде всего исходя из собственных
 желаний, потребностей и возможностей.
 
-## [Структура приложения.](https://github.com/yazabara/workout/wiki/Project-Structure)
+### [Структура приложения.](https://github.com/yazabara/workout/wiki/Project-Structure)
 
 
