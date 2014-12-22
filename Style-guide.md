@@ -5,7 +5,7 @@
 ## структура
 
 sass
-  ├── common.sass
+  ├── common.sass /n
   └── common
      ├── blocks
      |   ├── _social-links.scss
