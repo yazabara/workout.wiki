@@ -1,5 +1,5 @@
+# Структура.
 ```
-.
 ├── jade
 │   └── all jade files.
 ├── js
@@ -16,3 +16,7 @@
 ├── package.json - main application properties. 
 └── install.bat - bat install file (npm)
 ```
+
+## Jade
+В этом блоке описываются все jade-файлы, т.е. непосредственно верстка страниц и блоков.
+Подробнее можно почитать :+1: 
