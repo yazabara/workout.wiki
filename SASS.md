@@ -5,10 +5,10 @@ sass
   ├── common.sass
   └── common
         ├── blocks
-        |   ├── _social-links.scss
-        │   ├── _sticky-footer.scss
-        │   ├── ...
-        │   └── _some-block.sass
+        |    ├── _social-links.scss
+        │    ├── _sticky-footer.scss
+        │    ├── ...
+        │    └── _some-block.sass
         ├── pages
         │    ├── login
         |    |     └── _login-part.scss
