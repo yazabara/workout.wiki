@@ -4,22 +4,22 @@
 sass
   ├── common.sass
   └── common
-     ├── blocks
-     |   ├── _social-links.scss
-     │   ├── _sticky-footer.scss
-     │   ├── ...
-     │   └── _some-block.sass
-     ├── pages
-     │    ├── login
-     |    |     └── _login-part.scss
-     │    ├── ...
-     │    └── _login.sass
-     ├── _fonts.scss
-     ├── _main.scss
-     ├── _pages.scss
-     ├── _mixins.scss
-     ├── _blocks.scss
-     └── _variables.scss
+        ├── blocks
+        |   ├── _social-links.scss
+        │   ├── _sticky-footer.scss
+        │   ├── ...
+        │   └── _some-block.sass
+        ├── pages
+        │    ├── login
+        |    |     └── _login-part.scss
+        │    ├── ...
+        │    └── _login.sass
+        ├── _fonts.scss
+        ├── _main.scss
+        ├── _pages.scss
+        ├── _mixins.scss
+        ├── _blocks.scss
+        └── _variables.scss
 ```
 
 common.sass - файл, включающий в себя import других файлов.:
