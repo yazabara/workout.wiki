@@ -9,7 +9,7 @@
 ├── public
 │   └── folder for server static resources.(all css, js, images, icons)
 ├── release
-│   └── release folder - result html with compressed and minimified files (css,js)
+│   └── release folder - result html with compressed and minimified files
 ├── server
 │   └── setup nodeJs server.
 ├── Gruntfile.js -gtunt tasks.
