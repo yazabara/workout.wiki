@@ -62,7 +62,9 @@ common.sass - файл, включающий в себя import других ф�
 
 К примеру:
 
-._login-wrapper_ {
+```
+.login-wrapper {
   ...
-  **.container **{
+  .container {
     ...
+```
