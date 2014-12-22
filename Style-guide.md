@@ -4,12 +4,8 @@
 
 ## структура
 
-`sass
-  ├── common.sass /n
-  └── common`
-
 sass
-  ├── common.sass /n
+  ├── common.sass
   └── common
      ├── blocks
      |   ├── _social-links.scss
