@@ -4,6 +4,7 @@
 
 ## структура
 
+```
 sass
   ├── common.sass
   └── common
@@ -22,3 +23,4 @@ sass
      ├── _pages.scss
      ├── _mixins.scss
      └── _variables.scss
+```
