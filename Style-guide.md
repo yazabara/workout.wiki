@@ -22,5 +22,22 @@ sass
      ├── _main.scss
      ├── _pages.scss
      ├── _mixins.scss
+     ├── _blocks.scss
      └── _variables.scss
 ```
+
+common.sass - файл, включающий в себя import других файлов.:
+`
+@import "common/mixins";
+@import "common/main";
+@import "common/blocks";
+@import "common/fonts";
+@import "common/pages";
+`
+
+Соответственно:
+ * _mixins.scss - содержит основные mixin'ы.
+ * _fonts.scss - содержит основные font.
+ * _pages.scss - включает в себя import'ы всех pages.
+ * _main.scss - основные стили для всего приложения.
+ * _blocks.scss - содержит импорт всех блоков(блок - это общая часть для приложения, к примеру footer).
