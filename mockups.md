@@ -1,1 +1,1 @@
-new Training - https://alouka.com/#aqSjwW/v5
+new Training - https://alouka.com/#aqSjwW/v6
